@@ -1,3 +1,3 @@
 # Quick Guide to Plugin Development
 
-For plugin examples, see the 'README.md
+For plugin examples, see the ‘README.md
